@@ -1,0 +1,6 @@
+{
+  "name": "市區道路安全設施佈放規劃系統",
+  "description": "台灣市區道路施工交通維持與安全設施佈放系統，支援現場照片路況判讀、平面施工圖、示意圖與建議器材數量表。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
